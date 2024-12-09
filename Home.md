@@ -8,9 +8,6 @@ Welcome to the **CyberSources** Wiki! This space serves as a detailed guide to u
 
 - Cybersources is your go-to hub for sharing tools, resources, and knowledge in the world of cybersecurity, programming, and tech. Whether you're a beginner or an expert, this is the perfect place to learn, share, and collaborate.
 
-🔗  The Cybersources GitHub Repository: A curated collection of tools and materials to empower your tech journey.
-💬  The Cybersources Discord Server: A collaborative space to discuss tools, ask questions, and connect with like-minded individuals.
-📢  The r/Cybersources Reddit: Stay updated, share resources, and engage with the wider community.
 
 ### 💡 Why Join?
 
@@ -28,6 +25,10 @@ The project repository is organized as follows:
 - **`LICENSE`**: License details.
 
 
-## Contact
+## Contact and Links
 
 If you have any questions, feel free to reach out to the maintainers via the [Issues page](https://github.com/brunoooost/cybersources/issues) or [email](mailto:brunoooost@proton.me).
+
+[GitHub Repository](https://github.com/brunoooost/cybersources): A curated collection of tools and materials to empower your tech journey.
+[Discord Server](https://discord.gg/DVXAMeae48): A collaborative space to discuss tools, ask questions, and connect with like-minded individuals.
+[Reddit](https://www.reddit.com/r/cybersources/): Stay updated, share resources, and engage with the wider community.
