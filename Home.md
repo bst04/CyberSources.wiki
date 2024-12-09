@@ -29,6 +29,6 @@ The project repository is organized as follows:
 
 If you have any questions, feel free to reach out to the maintainers via the [Issues page](https://github.com/brunoooost/cybersources/issues) or [email](mailto:brunoooost@proton.me).
 
-[GitHub Repository](https://github.com/brunoooost/cybersources): A curated collection of tools and materials to empower your tech journey.
-[Discord Server](https://discord.gg/DVXAMeae48): A collaborative space to discuss tools, ask questions, and connect with like-minded individuals.
-[Reddit](https://www.reddit.com/r/cybersources/): Stay updated, share resources, and engage with the wider community.
+- [GitHub Repository](https://github.com/brunoooost/cybersources): A curated collection of tools and materials to empower your tech journey.
+- [Discord Server](https://discord.gg/DVXAMeae48): A collaborative space to discuss tools, ask questions, and connect with like-minded individuals.
+- [Reddit](https://www.reddit.com/r/cybersources/): Stay updated, share resources, and engage with the wider community.
