@@ -1,4 +1,4 @@
-# **CyberSources Wiki**
+# **CyberSources Wiki**https://github.com/brunoooost/cybersources/wiki/_new
 
 Welcome to the **CyberSources** Wiki! This space serves as a detailed guide to understanding, utilizing, and contributing to the CyberSources project. Whether you're a developer, researcher, or an enthusiast, this wiki has the resources you need to make the most of the project.
 
@@ -6,8 +6,20 @@ Welcome to the **CyberSources** Wiki! This space serves as a detailed guide to u
 
 ## What is CyberSources?
 
-CyberSources is an open-source project aimed at [brief description of the project's purpose].  
-It provides [key features or functionalities, e.g., tools, libraries, or frameworks] to help [specific audience or use case].
+Cybersources is your go-to hub for sharing tools, resources, and knowledge in the world of cybersecurity, programming, and tech. Whether you're a beginner or an expert, this is the perfect place to learn, share, and collaborate.
+
+🔗 The Cybersources GitHub Repository: A curated collection of tools and materials to empower your tech journey.
+💬 The Cybersources Discord Server: A collaborative space to discuss tools, ask questions, and connect with like-minded individuals.
+📢 The r/Cybersources Reddit: Stay updated, share resources, and engage with the wider community.
+
+💡 Why Join?
+
+Explore and contribute to a vast library of cyber tools and resources.
+Connect with a passionate community of learners and professionals.
+Stay on top of the latest developments in cybersecurity and tech.
+Let’s grow, learn, and share together.
+
+
 
 ## Repository Structure
 
