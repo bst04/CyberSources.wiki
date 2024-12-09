@@ -19,4 +19,4 @@ The project repository is organized as follows:
 
 ## Contact
 
-If you have any questions, feel free to reach out to the maintainers via the [[Issues page](https://github.com/brunoooost/cybersources/issues)](https://github.com/brunoooost/cybersources/issues) or [email](mailto:brunoooost@proton.me).
+If you have any questions, feel free to reach out to the maintainers via the [Issues page](https://github.com/brunoooost/cybersources/issues)(https://github.com/brunoooost/cybersources/issues) or [email](mailto:brunoooost@proton.me).
